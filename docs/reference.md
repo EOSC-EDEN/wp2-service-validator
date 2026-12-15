@@ -34,7 +34,7 @@ The API, the CLI and `ServiceValidator.validate_url()` return the same object. A
 | Field | Meaning |
 |-------|---------|
 | `valid` | `true` if the endpoint answers like the expected service type |
-| `score` | Confidence from 0 to 10. The criteria are listed in SV-REQ-012 of the [specification](specification.md#requirement-group-5-scoring-and-reporting) |
+| `score` | Confidence from 0 to 10. The criteria are listed in SV-REQ-014 of the [specification](specification.md#requirement-group-5-scoring-and-reporting) |
 | `url` | The URL that was validated, which is the constructed URL if one was used |
 | `status_code` | HTTP status of the final response |
 | `content_type`, `expected_content_type` | Received `Content-Type` and the types the profile accepts |
