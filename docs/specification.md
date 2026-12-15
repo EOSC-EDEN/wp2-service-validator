@@ -111,7 +111,7 @@ The SV does not map to any of the Core Preservation Processes (CPPs). The CPPs d
 *   An inferred type only says what the endpoint looks like. It cannot reveal a mislabelled endpoint, because there is no claim to check.
 *   Inference misses base URLs that only answer a protocol-specific query (e.g. OGC services) and types without body signatures (e.g. generic REST APIs). Types that share their signatures, such as OAI-PMH and Static OAI, cannot be told apart.
 *   Spec URLs are read from the initial response even when the magic URL decided the result (see the example below).
-*   The HTTP API filters only by URL scheme and does not block requests to internal addresses.
+*   The HTTP API refuses URLs that point to internal addresses, but it does not check redirects.
 
 ## **Example of Validation Output**
 
